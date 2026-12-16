@@ -17,7 +17,16 @@ authors:
 repository-code: "https://github.com/iyanmv/spanish-christmas-lottery"
 url: "https://github.com/iyanmv/spanish-christmas-lottery"
 license: CC0-1.0
+version: "2026.12"
 date-released: "2026-12-16"
+doi: "10.5281/zenodo.25288410"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25288410"
+    description: "DOI of version 2026.12"
+  - type: doi
+    value: "10.5281/zenodo.25288409"
+    description: "Concept DOI, which always resolves to the latest version"
 keywords:
   - lottery
   - Spanish Christmas Lottery

@@ -1,5 +1,7 @@
 # spanish-christmas-lottery
 
+[![DOI](https://zenodo.org/badge/github/1499103506.svg)](https://doi.org/10.5281/zenodo.25288409)
+
 Official lists of winning numbers of the Spanish Christmas Lottery
 (*Sorteo Extraordinario de Navidad*) from 2007 to 2025.
 
@@ -98,6 +100,15 @@ been digitized. They can only be consulted on-site, by appointment, at SELAE's
 
 Visiting the archive to digitize the older lists, and adding them to this
 repository, may be done in the future.
+
+## Citation
+
+This repository is archived on Zenodo. If you use this data, please cite it. The
+DOI [10.5281/zenodo.25288409](https://doi.org/10.5281/zenodo.25288409) always
+points to the latest version. Each release also has its own DOI, such as
+[10.5281/zenodo.25288410](https://doi.org/10.5281/zenodo.25288410) for version
+2026.12. The citation metadata is in [`CITATION.cff`](CITATION.cff), and GitHub
+shows it under "Cite this repository".
 
 ## License
 
