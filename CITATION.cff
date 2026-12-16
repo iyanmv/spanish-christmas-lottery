@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Spanish Christmas Lottery: winning numbers from 2007 to 2025"
+abstract: >-
+  Official prize lists of the Spanish Christmas Lottery (Sorteo Extraordinario
+  de Navidad) from 2007 to 2025, as published by Sociedad Estatal Loterías y
+  Apuestas del Estado (SELAE), together with a CSV file of all the numbers
+  drawn from the big drum, extracted from the PDFs. The lists from 2007 to 2012
+  were obtained through a public information request to the Spanish
+  Transparency Portal.
+authors:
+  - family-names: "Méndez Veiga"
+    given-names: "Iyán"
+    email: "me@iyanmv.com"
+    orcid: "https://orcid.org/0009-0004-8249-4661"
+repository-code: "https://github.com/iyanmv/spanish-christmas-lottery"
+url: "https://github.com/iyanmv/spanish-christmas-lottery"
+license: CC0-1.0
+date-released: "2026-12-16"
+keywords:
+  - lottery
+  - Spanish Christmas Lottery
+  - Lotería de Navidad
+  - Sorteo Extraordinario de Navidad
+  - SELAE
+  - dataset
+  - randomness
