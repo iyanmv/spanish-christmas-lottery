@@ -8,7 +8,7 @@ fi
 
 mkdir -p pdfs
 
-for year in {2013..2025}; do
+for year in {2013..2026}; do
     echo "=> Downloading lotery results from $year"
     curl \
         --silent \
